@@ -23,9 +23,9 @@ A wishlist is a list of state conditions StoryAssembler will pick fragments to m
   * **value**: any string or number
 
 **Advanced**
-You can add `"persistent": true` as a property, which means storyAssembler will constantly pick options that satisfy that. Such wishlist items can't gate scenes from finishing, as they're never technically "satisfied"
-Ex: { "condition": "friendly eq true", "persistent": true }
-_always prefer content with effects that set "friendly" to true_
+You can add `"persistent": true` as a property, which means storyAssembler will constantly pick options that satisfy that. Such wishlist items can't gate scenes from finishing, as they're never technically "satisfied"  
+Ex: { "condition": "friendly eq true", "persistent": true }  
+_always prefer content with effects that set "friendly" to true_  
 ## dataFiles
 ## startState
 ## sceneBackground
