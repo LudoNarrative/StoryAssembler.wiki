@@ -27,8 +27,14 @@ A wishlist is a list of state conditions StoryAssembler will pick fragments to m
     *Ex: `{ "condition": "friendly eq true", "persistent": true }`  (_always prefer content with effects that set "friendly" to true_)
   * You can force a wishlist item to be evaluated first or last using `"order" : "first"` or `"order" : "last"`. Since wishlist items are evaluated in order (although it will satisfy out of order if, for example, item 1 2 and 3 aren't satisfiable but 4 is) you can use this as a bit of a cludge to make sure wishlist items that are towards the end of the scene don't get satisfied at the very beginning.
     *Ex: `{ "condition": "outro eq true", "order" : "last" }`  (_after checking to see if any other wishlist items are true, check to see if you can pick something that sets "outro" to true)
-## dataFiles
+## dataFiles  
+An array of files that can be used in your scene. Because you can use multiple files, this means you can split up authoring tasks by beats or other criteria into separate files, to make it easier to collaborate, or even re-use files between scenes to get more mileage out of certain content.  
+Files are listed as `"text![filename alias]"`, where [filename] is the alias you gave the file in main.js when you added it in there.
 ## startState
+An array of commands that set up the state for your scene. These are run before the scene starts. They take the form `set [variable name] [variable value]` where `[variable name]` is any string and `[variable value]` is any string or number.  
+  * Ex: `"set establishSetting true"`
+  * Ex: `"set friendConfidence 5"`
+  * Ex: `"set favoritePet caterpillar"`
 ## sceneBackground
 ## UIvars
 ## mode
