@@ -17,17 +17,17 @@ A character is a collection of custom template values and avatar states, package
     * They're in an array, so `["tension gte 2", "friendliness lt 5"]` means that particular avatar will only display if both are true
     * the arrays are "anded" together (so if even one state condition isn't true in them, the avatar won't display)
   * Example:  
-  * `{  
-"id" : "protagonist",  
-"avatarStates" : [  
-{ "state": ["default"], "img": "assets/avatars/char3/char3_20s_neutral.png"},  
-{ "state": ["tension gte 2"], "img": "assets/avatars/char3/char3_20s_disappointed.png"}  
-],  
-"properties" : {  
-"name": "Emma",  
-"nickname" : "Em",  
-"pronouns" : "she"  
-}  
+  * `{`  
+"id" : "protagonist",`  
+"avatarStates" : [`  
+{ "state": ["default"], "img": "assets/avatars/char3/char3_20s_neutral.png"},`  
+{ "state": ["tension gte 2"], "img": "assets/avatars/char3/char3_20s_disappointed.png"}`  
+],`  
+"properties" : {`  
+"name": "Emma",`  
+"nickname" : "Em",`  
+"pronouns" : "she"`  
+}`  
 }`  
 ## wishlist
 A wishlist is a list of state conditions StoryAssembler will pick fragments to meet. Their basic format is `[state variable] [comparison operator] [value]` (for example, `tension gt 4`)
