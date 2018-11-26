@@ -7,7 +7,7 @@ Because we use HanSON to parse it, you can use // to comment the file (as in exa
 
 # File Components
 ## Id
-This is the id your scene has in the game, and the value you'll put into Coordinator to hook it up
+This is the id your scene has in the game, and the value you'll put into Coordinator.js to hook it up
 ## Characters
 A character is a collection of custom template values and avatar states, packaged together under an id
 ### Id
