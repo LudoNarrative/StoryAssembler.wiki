@@ -3,7 +3,7 @@ The scene config file is where you put all the information that tells StoryAssem
 
 If you're trying this for the first time, your best bet is to open up the example.json file in js/StoryAssembler/data/scene-configs and see how it works, and even just duplicate it and change the values (but be careful you step through each one and update it for your scene, as forgetting to change one may result in strange bugs that are hard to trace).
 
-Because we use HanSON to parse it, you can use // to comment the file (as in example.json).
+Because we use [HanSON](https://github.com/timjansen/hanson) to parse it, you can use // to comment the file (as in example.json).
 
 # File Components
 ## id
