@@ -17,6 +17,15 @@ A character is a collection of custom template values and avatar states, package
     * They're in an array, so `["tension gte 2", "friendliness lt 5"]` means that particular avatar will only display if both are true
     * the arrays are "anded" together (so if even one state condition isn't true in them, the avatar won't display)
 ## wishlist
+A wishlist is a list of state conditions StoryAssembler will pick fragments to meet. Their basic format is `[state variable] [comparison operator] [value]` (for example, `tension gt 4`)
+  * **state variable**: any word that doesn't contain special characters or spaces. Valid example: tension, char1Anger, possessesSecretPlotItem
+  * **comparison operator**: gt (>) lt (<) gte (>=) lte (<=) eq (==)
+  * **value**: any string or number
+
+**Advanced**
+You can add `"persistent": true` as a property, which means storyAssembler will constantly pick options that satisfy that. Such wishlist items can't gate scenes from finishing, as they're never technically "satisfied"
+Ex: { "condition": "friendly eq true", "persistent": true }
+_always prefer content with effects that set "friendly" to true_
 ## dataFiles
 ## startState
 ## sceneBackground
