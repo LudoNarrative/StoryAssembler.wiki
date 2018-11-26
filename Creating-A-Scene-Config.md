@@ -29,7 +29,9 @@ A wishlist is a list of state conditions StoryAssembler will pick fragments to m
     *Ex: `{ "condition": "outro eq true", "order" : "last" }`  (_after checking to see if any other wishlist items are true, check to see if you can pick something that sets "outro" to true)
 ## dataFiles  
 An array of files that can be used in your scene. Because you can use multiple files, this means you can split up authoring tasks by beats or other criteria into separate files, to make it easier to collaborate, or even re-use files between scenes to get more mileage out of certain content.  
-Files are listed as `"text![filename alias]"`, where `[filename alias]` is the alias you gave the file in main.js when you added it in there.
+Files are listed as `"text![filename alias]"`, where `[filename alias]` is the alias you gave the file in main.js when you added it in there.  
+  * Ex: `"text!globalData"`
+  * Ex: `"text!introSceneData"`
 ## startState
 An array of commands that set up the state for your scene. These are run before the scene starts. They take the form `set [variable name] [variable value]` where `[variable name]` is any string and `[variable value]` is any string or number.  
   * Ex: `"set establishSetting true"`
