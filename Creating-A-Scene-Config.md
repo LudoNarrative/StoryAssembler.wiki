@@ -18,16 +18,16 @@ A character is a collection of custom template values and avatar states, package
     * the arrays are "anded" together (so if even one state condition isn't true in them, the avatar won't display)
   * Example:  
   * `{`  
-`&nbsp;&nbsp;&nbsp;"id" : "protagonist",`  
-`&nbsp;&nbsp;&nbsp;"avatarStates" : [`  
-`&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;{ "state": ["default"], "img": "assets/avatars/char3/char3_20s_neutral.png"},`  
-`&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;{ "state": ["tension gte 2"], "img": "assets/avatars/char3/char3_20s_disappointed.png"}`  
-`&nbsp;&nbsp;&nbsp;],`  
-`&nbsp;&nbsp;&nbsp;"properties" : {`  
-`&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"name": "Emma",`  
-`&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"nickname" : "Em",`  
-`&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"pronouns" : "she"`  
-`&nbsp;&nbsp;&nbsp;}`  
+`   "id" : "protagonist",`  
+`   "avatarStates" : [`  
+`      { "state": ["default"], "img": "assets/avatars/char3/char3_20s_neutral.png"},`  
+`      { "state": ["tension gte 2"], "img": "assets/avatars/char3/char3_20s_disappointed.png"}`  
+`   ],`  
+`   "properties" : {`  
+`      "name": "Emma",`  
+`      "nickname" : "Em",`  
+`      "pronouns" : "she"`  
+`   }`  
 `}`  
 ## wishlist
 A wishlist is a list of state conditions StoryAssembler will pick fragments to meet. Their basic format is `[state variable] [comparison operator] [value]` (for example, `tension gt 4`)
