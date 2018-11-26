@@ -23,9 +23,10 @@ A wishlist is a list of state conditions StoryAssembler will pick fragments to m
   * **value**: any string or number
 
 **Advanced**  
-You can add `"persistent": true` as a property, which means storyAssembler will constantly pick options that satisfy that. Such wishlist items can't gate scenes from finishing, as they're never technically "satisfied"  
-Ex: { "condition": "friendly eq true", "persistent": true }  
-_always prefer content with effects that set "friendly" to true_  
+  * You can add `"persistent": true` as a property, which means storyAssembler will constantly pick options that satisfy that. Such wishlist items can't gate scenes from finishing, as they're never technically "satisfied"  
+    *Ex: `{ "condition": "friendly eq true", "persistent": true }`  (_always prefer content with effects that set "friendly" to true_)
+  * You can force a wishlist item to be evaluated first or last using `"order" : "first"` or `"order" : "last"`. Since wishlist items are evaluated in order (although it will satisfy out of order if, for example, item 1 2 and 3 aren't satisfiable but 4 is) you can use this as a bit of a cludge to make sure wishlist items that are towards the end of the scene don't get satisfied at the very beginning.
+    *Ex: `{ "condition": "outro eq true", "order" : "last" }`  (_after checking to see if any other wishlist items are true, check to see if you can pick something that sets "outro" to true)
 ## dataFiles
 ## startState
 ## sceneBackground
