@@ -12,12 +12,16 @@ This is the id your scene has in the game, and the value you'll put into Coordin
 A character is a collection of custom template values and avatar states, packaged together under an id
   * **Id**: The unique identifier for your character
   * **AvatarStates**: This tells StoryAssembler when to display a particular avatar for your character.
+    * The easiest one is done by just putting `default` in the array, which tells StoryAssembler to use that picture as the default one for the character, if no other avatars are valid.
+    * They use the same state format as conditions in fragments, i.e. `tension gte 2`, which means "the state variable tension is greater than or equal to 2".
+    * They're in an array, so `["tension gte 2", "friendliness lt 5"]` means that particular avatar will only display if both are true
+    * the arrays are "anded" together (so if even one state condition isn't true in them, the avatar won't display)
 ## wishlist
-## DataFiles
-## StartState
-## SceneBackground
+## dataFiles
+## startState
+## sceneBackground
 ## UIvars
-## Mode
-## FallbackText
-## IntroText
-## DescriptionText
+## mode
+## fallbackText
+## introText
+## descriptionText
