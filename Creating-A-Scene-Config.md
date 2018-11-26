@@ -6,13 +6,13 @@ If you're trying this for the first time, your best bet is to open up the exampl
 Because we use HanSON to parse it, you can use // to comment the file (as in example.json).
 
 # File Components
-## Id
+## id
 This is the id your scene has in the game, and the value you'll put into Coordinator.js to hook it up
-## Characters
+## characters
 A character is a collection of custom template values and avatar states, packaged together under an id
   * **Id**: The unique identifier for your character
   * **AvatarStates**: This tells StoryAssembler when to display a particular avatar for your character.
-## Wishlist
+## wishlist
 ## DataFiles
 ## StartState
 ## SceneBackground
