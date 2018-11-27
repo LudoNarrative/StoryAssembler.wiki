@@ -2,7 +2,7 @@
 
 A narrative system for procedurally generating choice-based interactive narratives!  
 Powered jointly by an HTN (hierarchical task network) planner and state-forward planner.  
-(Think Twine on steroids, with alas no authoring GUI).
+Text and choices are greedily assembled from authored fragments that contain effects in order to satisfy a list of desired states passed in to the system.  
 
 ## How to Run (Mac)
 1. Start up Terminal
@@ -24,3 +24,6 @@ A simple example scene's files are located in js/StoryAssembler/data/scene-confi
 
 ## How Do I Start Writing?
 Your best bet is to [check out the wiki](https://github.com/LudoNarrative/StoryAssembler/wiki), where there are some walkthroughs!
+
+## Who's Used This Thing?
+A version of this system was used to drive the narrative component of [_Emma's Journey_](https://emmasjourney.soe.ucsc.edu/), a generative game about climate change created by UC Santa Cruz.
