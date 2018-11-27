@@ -1,5 +1,4 @@
 # StoryAssembler
-After downloading the repo...
 
 # How to Run (Mac)
 1. Start up Terminal
@@ -16,3 +15,8 @@ After downloading the repo...
   *Python 2: python -m SimpleHttPServer 
 6. Start a web browser and go to http://localhost:8000
 
+# Example Scene
+A simple example scene's files are located in js/StoryAssembler/data/scene-configs (the config file) and scene-content (the content file)
+
+# How Do I Start Writing?
+Your best bet is to [check out the wiki](https://github.com/LudoNarrative/StoryAssembler/wiki), where there are some walkthroughs!
