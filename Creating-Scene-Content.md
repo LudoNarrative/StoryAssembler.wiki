@@ -74,6 +74,8 @@ Choices use two main linking methods:
     _Example_: `{ "condition" : "introCompleted eq true" }`  
     (will pick a fragment with an effect `set introCompleted true`)
 ## conditions
-What needs to be true in the State for this fragment to be valid
+What needs to be true in the State for this fragment to be valid  
+(Condition syntax)[https://github.com/LudoNarrative/StoryAssembler/wiki/Conditions]
 ## effects
 Changes to the state run when this fragment is displayed
+(Effects syntax)[https://github.com/LudoNarrative/StoryAssembler/wiki/Effects]
