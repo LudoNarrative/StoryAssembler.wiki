@@ -57,13 +57,13 @@ Whether a fragment can be used multiple times. Value is either true or false.
 ## choiceLabel
 If a fragment can link here, what the label should be. Fragments without this field can never connect as choices, but if the story has reached the end of a particular choice structure, it will look for "base level" fragments to go to next, and hook them together via a "Continue" link.  
   
-  * You can use templates to make this field text dynamic
+  * You can use [templates](https://github.com/LudoNarrative/StoryAssembler/wiki/Templates) to make this field text dynamic
   * You can use conditional linking to make this field dynamic
 
 ## content
 This is the main body of text displayed.  
   
-  * You can use templates to make this field text dynamic
+  * You can use [templates](https://github.com/LudoNarrative/StoryAssembler/wiki/Templates) to make this field text dynamic
   * You can use conditional linking to make this field dynamic
 
 ## choices
