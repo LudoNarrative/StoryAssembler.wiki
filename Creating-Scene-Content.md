@@ -7,7 +7,7 @@ Because we use [HanSON](https://github.com/timjansen/hanson) to parse it, you ca
 
 # Data Structure
 This file is just a big array of JS objects. Therefore, you should start and end it with square brackets, and each fragment should start and end with curly braces.
-Example:
+Example:  
 `[`  
 `{`  
 `//first fragment code`  
