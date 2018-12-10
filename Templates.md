@@ -49,7 +49,7 @@ You can also nest templates inside each other to do additional state checks, etc
   * _If firstLectureFinished is true and firstLectureSuccess is false_: You played it and lost your cool! Oh no!  
   * _If firstLectureFinished is false_: First lecture hasn't been played yet!  
 
-#What Can I Template?
+# What Can I Template?
   * **Scene config**:
     * fallbackText
     * introText
