@@ -54,6 +54,7 @@ You can also nest templates inside each other to do additional state checks, etc
     * fallbackText
     * introText
     * descriptionText
+    * wishlist items
   * **Scene content**:
     * content
     * choiceLabel
