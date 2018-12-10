@@ -77,5 +77,5 @@ Choices use two main linking methods:
 What needs to be true in the State for this fragment to be valid.  
 [Condition syntax](https://github.com/LudoNarrative/StoryAssembler/wiki/Conditions)
 ## effects
-Changes to the state run when this fragment is displayed.
+Changes to the state run when this fragment is displayed.  
 [Effects syntax](https://github.com/LudoNarrative/StoryAssembler/wiki/Effects)
