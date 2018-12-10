@@ -1,6 +1,6 @@
 # Summary
-  * Used to explicitly gate to a certain fragment
-  * If you have other things impacting the state of the story (such as a game), it provides the glue that keeps the story contextual to the game
+  * Used to gate a fragment to only appear at certain times
+  * If other things impact the state of the story (such as a game), it provides the glue that keeps the story contextual to the game
 
 # Format
 `[state variable] [operator] [value]`  
