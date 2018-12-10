@@ -18,3 +18,54 @@ Example:
   }  
 ]
 ```  
+# Example Fragment
+Here's an example fragment, with links to each property description:
+```
+{
+  "id" : "exampleFragment",
+  "avatar": "friend1",
+  "repeatable" : true,
+  "choiceLabel" : "Show me an example.",
+  "content" : "This is an example fragment, which is terribly exciting!",
+  "choices" : [
+    { "gotoId" : "staticChoiceExample" },
+    { "condition" : "demoDynamicChoice eq true" }
+  ],
+  "conditions" : [ "introCompleted eq false" ],
+  "effects" : [ "set introCompleted true", "incr readerKnowledge 1"]
+},
+```
+# Fragment Fields
+
+## id
+The id of the fragment, which can be called directly by choices via "gotoId". Must be unique.
+
+## avatar
+The avatar to display when this fragment is displayed. This is only pertinent if you've set "avatarMode" in Coordinator.js to "oneMain". Otherwise you can ignore it.
+
+## repeatable
+Whether a fragment can be used multiple times. Value is either true or false.
+
+## choiceLabel
+If a fragment can link here, what the label should be. Fragments without this field can never connect as choices, but if the story has reached the end of a particular choice structure, it will look for "base level" fragments to go to next, and hook them together via a "Continue" link.  
+  
+  * You can use templates to make this field text dynamic
+  * You can use conditional linking to make this field dynamic
+
+## content
+This is the main body of text displayed.  
+  
+  * You can use templates to make this field text dynamic
+  * You can use conditional linking to make this field dynamic
+
+## choices
+Choices use two main linking methods:
+  * `gotoId`: an explicit link to another fragment (which must have a `choiceLabel`)  
+    _Example_: `{ "gotoId" : "prologue4" }`  
+  * `condition`: let the system dynamically find a fragment with a choiceLabel that satisfies the condition.  
+    _Example_: `{ "condition" : "introCompleted eq true" }`  
+    (will pick a fragment with an effect `set introCompleted true`)
+## conditions
+What needs to be true in the State for this fragment to be valid
+## effects
+Changes to the state run when this fragment is displayed
