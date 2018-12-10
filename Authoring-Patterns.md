@@ -88,5 +88,5 @@ The limitation of state evaluation in the system means that sometimes it will in
   * Allows you to run different grammars on the choiceLabels
   * Allows you to add different entry effects to the same fragment
 
-**Caveats**
+**Caveats**  
 Conditions should never appear in both. You have to put them in one or the other
