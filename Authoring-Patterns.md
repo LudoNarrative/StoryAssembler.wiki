@@ -43,7 +43,7 @@ For example, if the player makes a choice to be pacifist, then argumentMode can 
 
 {
    "id": "mainContent",
-   "content": "You would not believe how much of this stuff I ate in Spain. This recipe's okay, if I do say so myself!",
+   "content": "You would not believe how much of this stuff I ate in Spain.",
    "choices" : [
       {"gotoId": "quals"},
    ],
@@ -75,7 +75,7 @@ The limitation of state evaluation in the system means that sometimes it will in
 
 {
    "id": "mainContent",
-   "content": "You would not believe how much of this stuff I ate in Spain. This recipe's okay, if I do say so myself!",
+   "content": "You would not believe how much of this stuff I ate in Spain.",
    "choices" : [
       {"gotoId": "quals"},
    ],
