@@ -20,6 +20,9 @@ Example:
   }  
 ]
 ```  
+
+***
+
 # Example Fragment
 Here's an example fragment, with links to each property description:
 ```
@@ -37,6 +40,9 @@ Here's an example fragment, with links to each property description:
   "effects" : [ "set introCompleted true", "incr readerKnowledge 1"]
 },
 ```
+
+***
+
 # Fragment Fields
 
 ## id
