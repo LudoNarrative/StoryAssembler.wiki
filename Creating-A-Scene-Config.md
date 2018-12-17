@@ -54,8 +54,6 @@ An array of commands that set up the state for your scene. These are run before 
 The image that's displayed as the background in this scene. Path should be relative from the root folder of the project. By default the background is set to cover everything and sit on the bottom of the screen, but you can change that by editing css/styles.css
 ## UIvars  
 These are the variables to display next to character avatars, RPG-style
-## mode  
-This isn't being used right now, as it was part of a feature set that got pruned from the open source release.
 ## fallbackText  
 The HTML displayed if StoryAssembler has an error when set to "release" mode. This makes it so that your scene can gracefully end if the reader encounters an edge case that you haven't caught yet in debugging!
 ## introText  
