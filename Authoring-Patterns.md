@@ -28,8 +28,8 @@ wishlist: [
 _When the scene begins, whatever `argumentMode` is set to in State will become what StoryAssembler tries to set `provokeArgument` to. For the second item, will seek to increment whatever the main character's trait is past 4_  
   
 **Features**  
-Allows insertion of state variables into wishlist items, allowing subsequent scenes to be affected by state modifications in previous ones.  
-For example, if the player makes a choice to be pacifist, then argumentMode can be set to false. Then in a subsequent scene, as illustrated above, the scene will prioritize to make sure provokeArgument is set to false. However, if they’d decided to be aggressive and that variable was set to true, the next scene would play out in the opposite manner.
+  * Allows insertion of state variables into wishlist items, allowing subsequent scenes to be affected by state modifications in previous ones.  
+For example, if the player makes a choice to be pacifist, then `argumentMode` can be set to `false`. Then in a subsequent scene, as illustrated above, the scene will prioritize to make sure `provokeArgument` is set to `false`. However, if they’d decided to be aggressive and that variable was set to true, the next scene would play out in the opposite manner.
 
 ***
 
