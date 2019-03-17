@@ -13,7 +13,7 @@ This is a collection of interesting authoring patterns that arise from StoryAsse
 _If this fragment is chosen, adds a new wishlist item `fightResolved eq true`. This means that StoryAssembler, if this fragment is visited, will start prioritizing to find a path that leads to fragments to satisfy that, in addition to the items set in the scene-config file._
     
 **Pattern Features**  
-  * Allows groupings of fragments to maintain internal assembly consistency, without cluttering up the main wishlist with items that are too-specific
+  * Allows groupings of fragments to maintain internal consistency, without cluttering up the main wishlist with items that are too-specific
   * In other words, allows nested hierarchies of wants, connected / initiated by effects that satisfy the main scene wishlist items
 
 ***
